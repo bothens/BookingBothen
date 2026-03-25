@@ -1,0 +1,185 @@
+.booking-calendar .rdp-root {
+  --rdp-accent-color: #1c1917;
+  --rdp-accent-background-color: #f5f5f4;
+  margin: 0;
+  font-family: inherit;
+}
+
+.booking-calendar .rdp-months {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.booking-calendar .rdp-month {
+  width: 280px !important;
+  display: block !important;
+}
+
+.booking-calendar .rdp-month_caption {
+  position: relative;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 40px;
+  padding-bottom: 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1c1917;
+}
+
+.booking-calendar .rdp-nav {
+  position: absolute;
+  top: 6px;
+  z-index: 10;
+  display: flex !important;
+  width: 100%;
+  justify-content: space-between !important;
+  padding: 0;
+  color: #d6d3d1;
+}
+
+.booking-calendar .rdp-button_next,
+.booking-calendar .rdp-button_previous {
+  display: flex !important;
+  width: 32px;
+  height: 32px;
+  align-items: center !important;
+  justify-content: center !important;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  color: #a8a29e;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.booking-calendar .rdp-button_next:hover,
+.booking-calendar .rdp-button_previous:hover {
+  background-color: #f5f5f4;
+  color: #1c1917;
+  transform: scale(1.05);
+}
+
+.booking-calendar .rdp-button_next:active,
+.booking-calendar .rdp-button_previous:active {
+  background-color: #e7e5e4;
+  transform: scale(0.9);
+}
+
+.booking-calendar .rdp-month_grid,
+.booking-calendar .rdp-table {
+  display: block !important;
+  width: 100% !important;
+  border-collapse: collapse;
+}
+
+.booking-calendar .rdp-weekdays,
+.booking-calendar .rdp-thead {
+  display: grid !important;
+  width: 100% !important;
+  grid-template-columns: repeat(7, 1fr) !important;
+  margin-bottom: 4px;
+}
+
+.booking-calendar .rdp-weeks,
+.booking-calendar .rdp-tbody {
+  display: block !important;
+  width: 100% !important;
+}
+
+.booking-calendar .rdp-week,
+.booking-calendar .rdp-row {
+  display: grid !important;
+  width: 100% !important;
+  grid-template-columns: repeat(7, 1fr) !important;
+  margin-bottom: 2px;
+}
+
+.booking-calendar .rdp-weekday,
+.booking-calendar .rdp-head_cell {
+  display: flex !important;
+  height: 32px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #a8a29e !important;
+  font-size: 0.65rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+}
+
+.booking-calendar .rdp-day {
+  position: relative !important;
+  display: flex !important;
+  width: 40px !important;
+  height: 40px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 10px !important;
+  background: transparent !important;
+  color: #44403c !important;
+  cursor: pointer !important;
+  font-size: 0.85rem !important;
+  user-select: none !important;
+  touch-action: manipulation !important;
+  transition: background-color 0.1s ease, color 0.1s ease !important;
+}
+
+.booking-calendar .rdp-day:hover:not(.rdp-day_outside):not(.rdp-day_selected) {
+  background-color: #f5f5f4 !important;
+  color: #1c1917 !important;
+}
+
+.booking-calendar .rdp-day:active:not(.rdp-day_outside) {
+  background-color: #e7e5e4 !important;
+  opacity: 0.7 !important;
+}
+
+.booking-calendar .rdp-day_selected {
+  background-color: #1c1917 !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+}
+
+.booking-calendar .rdp-day_outside {
+  color: #d6d3d1 !important;
+  opacity: 0.3 !important;
+}
+
+.booking-calendar .day-booked {
+  background-color: #fef2f2 !important;
+  color: #ef4444 !important;
+}
+
+.booking-calendar .day-pending {
+  background-color: #fffbeb !important;
+  color: #f59e0b !important;
+}
+
+.booking-calendar .day-available {
+  background-color: #f0fdf4 !important;
+  color: #10b981 !important;
+}
+
+.booking-calendar .rdp-day_range_middle {
+  background-color: #f5f5f4 !important;
+  color: #1c1917 !important;
+  border-radius: 0 !important;
+}
+
+.booking-calendar .rdp-day_range_start {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  background-color: #1c1917 !important;
+  color: #fff !important;
+}
+
+.booking-calendar .rdp-day_range_end {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  background-color: #1c1917 !important;
+  color: #fff !important;
+}
